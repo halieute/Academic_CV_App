@@ -245,22 +245,32 @@ def gen_preamble():
 
 #show: resume.with(
   author: (
-    firstname: "Jane",
-    lastname: "Doe",
-    email: "jane.doe@example.com",
-    phone: "(+1) 234-567-8901",
-    homepage: "https://example.com",
-    github: "username",
-    address: "123 Science Building, Example University, Anytown, ST 12345",
+    firstname: "Souleymane",
+    lastname: "Maman Nouri Souley",
+    email: "ssouley@uta.cv",
+    phone: "+22799717923",
+    homepage: "https://uta.cv",
+    github: "halieute",
+    address: "Niamey 4 Municipal District, Bassora, Niamey-Niger",
     positions: (
       "Assistant Professor",
-      "Data Scientist",
+      "Environmental & Aquatic Scientist",
     ),
     custom: (
-      (text: "username", icon: "twitter", link: "https://twitter.com/username"),
-      (text: "Jane Doe", icon: "linkedin", link: "https://www.linkedin.com/in/username"),
-      (text: "Jane Doe", icon: "google-scholar", link: "https://scholar.google.com"),
-      (text: "0000-0000-0000-0000", icon: "orcid", link: "https://orcid.org/0000-0000-0000-0000"),
+      (text: "NouriSoule22856", icon: "twitter", link: "https://twitter.com/NouriSoule22856"),
+      (text: "Souleymane Maman Nouri Souley", icon: "linkedin", link: "https://www.linkedin.com/in/souleymanemamannourisouley"),
+      (text: "Souleymane Maman Nouri Souley", icon: "google-scholar", link: "https://scholar.google.com/citations?user=c5ub8zIAAAAJ&hl=en"),
+      (text: "0009-0007-9857-0392", icon: "orcid", link: "https://orcid.org/0009-0007-9857-0392"),
+      (text: "halieute", icon: "github", link: "https://github.com/halieute"),
+      (text: "NouriSoule22856", icon: "twitter", link: "https://twitter.com/NouriSoule22856"),
+      (text: "Souleymane Maman Nouri Souley", icon: "linkedin", link: "https://www.linkedin.com/in/souleymanemamannourisouley"),
+      (text: "Souleymane Maman Nouri Souley", icon: "google-scholar", link: "https://scholar.google.com/citations?user=c5ub8zIAAAAJ&hl=en"),
+      (text: "0009-0007-9857-0392", icon: "orcid", link: "https://orcid.org/0009-0007-9857-0392"),
+      (text: "halieute", icon: "github", link: "https://github.com/halieute"),
+      (text: "NouriSoule22856", icon: "twitter", link: "https://twitter.com/NouriSoule22856"),
+      (text: "Souleymane Maman Nouri Souley", icon: "linkedin", link: "https://www.linkedin.com/in/souleymanemamannourisouley"),
+      (text: "Souleymane Maman Nouri Souley", icon: "google-scholar", link: "https://scholar.google.com/citations?user=c5ub8zIAAAAJ&hl=en"),
+      (text: "0009-0007-9857-0392", icon: "orcid", link: "https://orcid.org/0009-0007-9857-0392"),
     ),
   ),
   profile-picture: none,
@@ -276,7 +286,7 @@ def gen_preamble():
 #set heading(bookmarked: true)
 
 // Set PDF document title
-#set document(title: "Jane Doe - CV")"""
+#set document(title: "Souleymane Maman Nouri Souley - CV")"""
 
 
 def gen_education(about):

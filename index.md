@@ -1,7 +1,7 @@
 ---
-title: Jane Doe
-subtitle: Open-Source Software Engineer & Data Scientist
-description: Jane Doe, Assistant Professor at Example University, builds open-source tools for data science and machine learning.
+title: Souleymane Maman Nouri Souley
+subtitle: Environmental & Aquatic Scientist | Freshwater Fisheries Ecology | Ocean-Atmosphere Interaction | Remote Sensing
+description: Souleymane Maman Nouri Souley, Assistant Professor at Example University, builds open-source tools for data science and machine learning.
 # thumbnail: images/profile-thumbnail.webp
 ---
 
@@ -10,8 +10,8 @@ description: Jane Doe, Assistant Professor at Example University, builds open-so
 :::{grid-item}
 :columns: 12 12 4 4
 
-```{image} logo.png
-:alt: Jane Doe
+```{image} logo.jpg
+:alt: Souleymane Maman Nouri Souley
 :width: 95%
 ```
 
@@ -20,22 +20,23 @@ description: Jane Doe, Assistant Professor at Example University, builds open-so
 :::{grid-item}
 :columns: 12 12 8 8
 
-**Software Engineer** | **Data Scientist**
+**Freshwater Fisheries Ecology** | **Remote Sensing** | **Climate Change Science** | **Marine Science**
 
-[Department of Computer Science](https://example.com/cs), Example University
+[WASCAL Cabo Verde School](https://wascalcv.org/), Universidade Técnica do Atlântico (UTA) | Instituto de Engenharia e Ciências do Mar (ISECMAR)
 
-[123 Science Building](https://maps.google.com), Anytown, ST 12345
+[Niamey 4 Municipal District](https://maps.app.goo.gl/2f5hiPfkbFu2D9MH7), Bassora, Niamey-Niger
 
-[jane.doe@example.com](mailto:jane.doe@example.com) | [example.com](https://example.com)
+[ssouley@uta.cv](mailto:ssouley@uta.cv) | [uta.cv](https://uta.cv)
 
 **Research Interests:** Data Science, Machine Learning, Open-Source Software Development, Cloud Computing
 
 [CV (PDF)](cv.pdf) |
-[Google Scholar](https://scholar.google.com) |
-[ORCID](https://orcid.org/0000-0000-0000-0000) |
-[LinkedIn](https://www.linkedin.com/in/username) |
-[GitHub](https://github.com/username) |
-[Twitter](https://twitter.com/username)
+[Google Scholar](https://scholar.google.com/citations?user=c5ub8zIAAAAJ&hl=en) |
+[ORCID](https://orcid.org/0009-0007-9857-0392) |
+[LinkedIn](https://www.linkedin.com/in/souleymanemamannourisouley) |
+[GitHub](https://github.com/halieute) |
+[Twitter](https://twitter.com/NouriSoule22856) |
+[ResearchGate](https://www.researchgate.net/profile/Souleymane-Souley?ev=hdr_xprf)
 
 :::
 ::::

@@ -11,9 +11,9 @@ keywords:
 
 # Presentations
 
-Dr. Doe regularly gives talks, workshops, and keynote presentations at conferences and universities on topics including open-source software, data science, and machine learning.
+Mr. Souley regularly gives talks, workshops, and keynote presentations at conferences and universities on avrious topics related to fisheries.
 
-## Workshop Host
+<!-- ## Workshop Host
 
 :::{dropdown} 2026
 :open:
@@ -51,16 +51,16 @@ Dr. Doe regularly gives talks, workshops, and keynote presentations at conferenc
 
 B. Johnson, **J. Doe**. "Neural network architectures for spatial data." *Proceedings of the AAAI Conference on Artificial Intelligence*. 2024.
 
----
+--- -->
 
 ## Conference Presentations
 
-:::{dropdown} 2026
+:::{dropdown} 2025
 :open:
-- **J. Doe**. "Advances in open-source data science tools." *AAAS Annual Meeting*. Phoenix, AZ. February 2026.
+- **S. M. N. Souley**. "Physico‑chemical characterization of the Niger River and impacts on Mormyridae biodiversity." *2nd PAUWES International Conference*. Tlemcen, Algeria. December 2025.
 :::
 
-:::{dropdown} 2025
-- **J. Doe**, A. Johnson. "Cloud-based machine learning pipelines." *AGU Fall Meeting*. New Orleans, LA. December 2025.
-- **J. Doe**. "Open-source tools for reproducible research." *SciPy Conference*. Austin, TX. July 2025.
+:::{dropdown} 2024
+- **S. M. N. Souley**, •	First assessment of Mormyridae diversity and abundance in the Niger River at Niamey." *1st PAULESI International Conference*. Ibadan, Nigeria. November 2024.
+- **S. M. N. Souley**. "Open-source tools for reproducible research." *9th World Fisheries Congress*. Seattle, Washington, USA. March 2024.
 :::

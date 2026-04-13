@@ -10,53 +10,54 @@ keywords:
 
 # Research
 
-Dr. Doe's research focuses on advancing open-source data science through machine learning and cloud computing.
+M.S. Souleymane's research focuses on advancing open-source data science through machine learning and cloud computing.
 
 ## Research Areas
 
+- Freshwater Fisheries Ecology and biodiversity conservation
+- Marine Biogeochemistry
+- Ocean–Atmosphere Interactions and dust deposition  
+- Phytoplankton Ecology
+= Aquatic Biodiversity
+- Remote Sensing
+- Sustainable inland fisheries and water management
 - Data Science
-- Machine Learning
 - Open-Source Software Development
-- Cloud Computing
 
 ---
 
-## Patents
-
-- J. Doe, J. Smith. "Method and system for automated data processing." U.S. Patent Application No. 12/345,678, filed January 2025.
-
----
-
-## Books
-
-- **J. Doe** (2026). *Data Science with Python*. Publisher Name. [https://example.com/book](https://example.com/book)
-
----
 
 ## Refereed Publications
 
-**Published**: 10 papers | **Citations**: 500+ | *h*-index: 8
-
-:::{dropdown} 2026
-:open:
-
-**J. Doe**, J. Smith, A. Johnson (2026). "Deep learning for geospatial analysis." *Journal of Data Science*, 15(3), 123--145. [https://doi.org/10.1234/example1](https://doi.org/10.1234/example1)
-
-A. Johnson, **J. Doe** (2026). "Scalable cloud computing for large datasets." *IEEE Transactions on Big Data*, 8(2), 456--470. [https://doi.org/10.1234/example2](https://doi.org/10.1234/example2)
-
-:::
+**Published**: 3 papers | **Citations**: 2+ | *h*-index: 1
 
 :::{dropdown} 2025
+:open:
 
-**J. Doe**, B. Williams (2025). "Open-source tools for reproducible research." *Nature Methods*, 22(1), 78--92. [https://doi.org/10.1234/example3](https://doi.org/10.1234/example3)
+**Souley S.M.N.**, Harouna M., Ado M.I., Youssoufa I. (2025). "Length-weight relationships and condition factors of Mormyridae species in the Niger River: implications for conservation and management. " *Limnology and Freshwater Biology*, 15(3), 215--221. [https://doi.org/10.31951/2658-3518-2025-A-2-215](https://doi.org/10.31951/2658-3518-2025-A-2-215)
 
-C. Brown, **J. Doe**, D. Lee (2025). "Machine learning in environmental science." *Environmental Modelling & Software*, 150, 105--120. [https://doi.org/10.1234/example4](https://doi.org/10.1234/example4)
+
+
+**MAMAN NOURI SOULEY.S**, MAHAMA.H, MOUSSA IBRAHIM.A, ISSIAKA.Y (2025). "First Assessment of Mormyridae Diversity and Abundance in the Niger River at Niamey, Niger." *Moroccan Journal of Agricultural Sciences*, 5(4), 225--231. [https://doi.org/10.5281/zenodo.14597360](https://doi.org/10.5281/zenodo.14597360)
 
 :::
+
+:::{dropdown} 2024
+
+**Souley, S. M. N.**, Mahaman, H., Ibrahim, A. M., & Issiaka, Y (2025). "Exploitation Parameters for the Mormyrus rume (Valenciennes, 1846) Population (Mormyridae fish) in the River Niger in Niamey (Niger, West Africa)" *Egyptian Journal of Aquatic Biology and Fisheries*, 28(5), 2019--2018. [https://doi.org/10.21608/ejabf.2024.389789](https://doi.org/10.21608/ejabf.2024.389789)
+
+
+:::
+
+## Submitted Manuscripts
+
+**Souley Maman Nouri, S**., Evora do Rosàrio, N. & Almeida, C (2026). Response of phytoplankton under varying environmental conditions in Cabo Verde: a seasonal and interannual analysis. *Environmental Research Communications.*
+
+**Souley Maman Nouri, S.**, Kache, S & Mahaman, H. (2026). Physico-chemical characterization of the Niger river in Niamey and its impacts on Mormyridae biodiversity. *Environmental Research Communications.*
 
 ---
 
-## Grants
+<!-- ## Grants
 
 ### Funded
 
@@ -77,4 +78,4 @@ J. Smith (PI), **J. Doe** (Co-PI). "Cloud Computing for Scientific Research." NS
 
 ### Pending
 
-**J. Doe** (PI). "AI-Driven Data Analytics Platform." NSF. $600,000. 2026--2029. (Submitted March 2026)
+**J. Doe** (PI). "AI-Driven Data Analytics Platform." NSF. $600,000. 2026--2029. (Submitted March 2026) -->

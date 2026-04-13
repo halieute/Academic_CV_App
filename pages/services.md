@@ -1,57 +1,49 @@
 ---
 title: Services
-description: Professional and institutional service activities.
+description: Professional, scientific, and community service activities.
 keywords:
-  - Editorial Services
-  - Peer Review
-  - Committees
   - Professional Service
+  - Scientific Affiliations
+  - Community Engagement
+  - Capacity Building
 ---
 
 # Services
 
-Dr. Doe serves the academic community through editorial roles, proposal review, conference organization, and institutional leadership.
+I contribute to professional and scientific communities through memberships, youth engagement, open mapping initiatives, and collaborative environmental work.
 
-## Professional Services
+## Professional & Scientific Affiliations
 
-| Period | Role |
-|--------|------|
-| 2024--present | Associate Editor, *Journal of Data Science* |
-| 2023--present | Program Committee Member, International Conference on Machine Learning (ICML) |
-| 2022--present | Reviewer, *Nature Methods*, *IEEE TPAMI*, *JMLR* |
-
----
-
-## Institutional Services
-
-### Department of Computer Science, Example University
-
-| Period | Role |
-|--------|------|
-| 2025--present | Graduate Admissions Committee Chair |
-| 2024--present | Curriculum Committee Member |
-| 2023--present | Seminar Series Organizer |
-
-### College of Sciences, Example University
-
-| Period | Role |
-|--------|------|
-| 2024--present | Research Computing Advisory Board Member |
-| 2023--2024 | Faculty Search Committee Member |
+| Period | Organization | Role |
+|--------|--------------|------|
+| Current | World Aquaculture Society | Member |
+| Current | World Youth Parliament for Water | Member |
+| Current | Global Youth Biodiversity Network - Niger | Member |
+| Current | OpenStreetMap / Humanitarian OpenStreetMap Team | Contributor |
+| Current | Youth Climate Movement (YOUNGO) | Member |
 
 ---
 
-## Disciplinary Services
+## Community and Environmental Engagement
 
-### Conference Organization
+- Support youth-led and community-centered actions on biodiversity conservation and climate resilience.
+- Contribute to open geospatial mapping activities for environmental and humanitarian purposes.
+- Participate in knowledge-sharing initiatives related to water resources and sustainable aquatic ecosystem management.
 
-| Year | Role |
-|------|------|
-| 2026 | Session Chair, International Data Science Conference |
-| 2025 | Workshop Organizer, PyCon |
-| 2024 | Program Committee, SciPy Conference |
+---
 
-### Proposal Review
+## Scientific Capacity Building and Knowledge Sharing
 
-- NSF Panel Reviewer (2024, 2025)
-- DOE Proposal Reviewer (2023)
+| Area | Contribution |
+|------|--------------|
+| Remote sensing and water quality | Participated in NASA ARSET trainings, including hyperspectral applications for aquatic systems and environmental monitoring. |
+| Sustainable water management | Completed specialized learning on sustainable lake management and related ecosystem practices. |
+| Aquatic food systems | Completed FAO e-learning training on aquatic food by-product valorization and sustainability pathways. |
+| Marine and aquatic sciences | Strengthened interdisciplinary practice through advanced technical training in marine microbiology and aquatic ecology tools. |
+
+---
+
+## Conference and Research Community Participation
+
+- Present research findings at regional and international scientific conferences focused on fisheries, biodiversity, and aquatic ecosystems.
+- Engage in collaborative research and field-based scientific activities that support evidence-based environmental management.

@@ -7,7 +7,7 @@ keywords:
   - Recognition
 ---
 
-# Awards & Honors
+<!-- # Awards & Honors
 
 A selection of awards and honors recognizing contributions to open-source software, research, and education.
 
@@ -19,4 +19,4 @@ A selection of awards and honors recognizing contributions to open-source softwa
 | 2023 | Early Career Research Award, College of Sciences, Example University |
 | 2022 | Graduate Teaching Award, Department of Computer Science, Example University |
 | 2021 | NSF CAREER Award |
-| 2020 | Best Dissertation Award, Example University |
+| 2020 | Best Dissertation Award, Example University | -->

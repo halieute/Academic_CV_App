@@ -1,6 +1,6 @@
 ---
 title: Software
-description: Open-source software projects created and maintained by Jane Doe.
+description: Open-source software projects created and maintained by Souleymane Maman Nouri Souley.
 keywords:
   - Open-source Software
   - Python
@@ -9,7 +9,7 @@ keywords:
 
 # Open-Source Software
 
-Dr. Doe is the creator and maintainer of several open-source software packages for data science and machine learning.
+Mr Souley is the creator and maintainer of several open-source software packages geospatial abnalysis, fisheries management and others.
 
 ---
 
@@ -53,17 +53,17 @@ Dr. Doe is the creator and maintainer of several open-source software packages f
 
 ::::{grid} 1 2 3 3
 
-:::{card} project-alpha
-:link: https://github.com/username/project-alpha
-A Python package for data analysis and visualization
+:::{card} geonexus
+:link: https://halieute.github.io/geonexus/
+A Python package for a geospatial data analysis and visualization
 :::
 
-:::{card} project-beta
+:::{card} in progress
 :link: https://github.com/username/project-beta
 Machine learning utilities for scientific computing
 :::
 
-:::{card} project-gamma
+:::{card} in progress
 :link: https://github.com/username/project-gamma
 Cloud computing tools for large-scale data processing
 :::
@@ -76,12 +76,12 @@ Cloud computing tools for large-scale data processing
 
 ::::{grid} 1 2 3 3
 
-:::{card} data-dashboard
+:::{card} data-dashboard comming soon
 :link: https://github.com/username/data-dashboard
 Interactive data visualization dashboard
 :::
 
-:::{card} ml-explorer
+:::{card} comming soon
 :link: https://github.com/username/ml-explorer
 Machine learning model exploration tool
 :::

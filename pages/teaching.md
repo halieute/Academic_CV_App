@@ -9,11 +9,21 @@ keywords:
 
 # Teaching
 
-Dr. Doe teaches courses in computer science and data science at Example University.
+<!-- Dr. Doe teaches courses in computer science and data science at Example University.
 
-## Self-Paced Online Courses
+## Self-Paced Online Courses -->
 
-| Course | Title | Website |
+
+# Teaching & Training
+
+## Laboratory and Field Training Support (2019–2023)
+Directorate of Fisheries & Aquaculture, Niger  
+- Assisted students in fisheries laboratory practicals  
+- Supported field sampling protocols and training sessions  
+- Supervised data collection for ecological assessments
+
+
+<!-- | Course | Title | Website |
 |--------|-------|---------|
 | CS 101 | Introduction to Programming | [Website](https://example.com/cs101) |
 | DS 201 | Data Science Fundamentals | [Website](https://example.com/ds201) |
@@ -56,6 +66,6 @@ Dr. Doe teaches courses in computer science and data science at Example Universi
 | Name | Program | Topic | Year |
 |------|---------|-------|------|
 | Carol Williams | M.S. | Natural language processing | 2025 |
-| David Brown | M.S. | Computer vision applications | 2024 |
+| David Brown | M.S. | Computer vision applications | 2024 | -->
 
 :::

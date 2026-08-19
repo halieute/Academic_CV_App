@@ -45,7 +45,7 @@ project:
     - file: pages/news.md
     - file: pages/blog.md
     - pattern: blog/*.md
-      hidden: true
+      # hidden: true
 site:
   options:
     logo: logo.png

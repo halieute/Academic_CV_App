@@ -30,3 +30,13 @@ April 1, 2026 -- A guide to building academic websites with MyST Markdown, inclu
 :::
 
 ::::
+
+
+::::{grid} 1 1 2 2
+
+:::{card} 🌍💧 Did You Know? Science Often Begins in the Field
+:link: ../blog/New-post
+Agust 19, 2026 -- Field data collection on the Niger River at Niamey and why environmental monitoring is essential for understanding aquatic ecosystems.
+:::
+
+::::

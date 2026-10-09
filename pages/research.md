@@ -57,11 +57,18 @@ Communications*, 8(5).  [https://doi.org/10.1088/2515-7620/ae6d88](https://doi.o
 
 :::
 
-## Submitted Manuscripts
+##  In preparation
 
-**Souley Maman Nouri, S**., Evora do Rosàrio, N. & Almeida, C (2026). Response of phytoplankton under varying environmental conditions in Cabo Verde: a seasonal and interannual analysis. *Environmental Research Communications.*
+**Souley, S.M.N.**, Mahaman, H. "Ecological stress in Mormyridae populations of the Niger River in urban fisheries (Niger)."
 
-**Souley Maman Nouri, S.**, Kache, S & Mahaman, H. (2026). Physico-chemical characterization of the Niger river in Niamey and its impacts on Mormyridae biodiversity. *Environmental Research Communications.*
+**Souley, S.M.N.** et al. "Typology of fishing gear and its influence on Mormyridae catches in the Niger River, Niamey."
+
+**Souley, S.M.N.** et al. "From Selectivity to Efficiency: Assessing CPUE of Fishing Gears Exploiting Mormyridae in the Niger River at Niamey."
+
+**Souley, S.M.N.**, Mounkaila, O.A.S., Ado, M. I., Mahaman, H., Abdou, I, Bello, H.M. "Growth performance of *Heterobranchus bidorsalis* and *Clarias gariepinus* juveniles fed imported floating pellets and locally formulated powdered feed in tank culture."
+
+**Souley, S.M.N.**, Abdou.I.F., Mounkaila, O.A.S., Ado, M. I., Mahaman, H., Abdou, I. "Comparative Zootechnical Performance of Three Nile Tilapia (Oreochromis niloticus) Strains (SH-LHA, BIG NIN, and SONA) from Larval Stage to Pre-Fattening in Niger."
+
 
 ---
 

@@ -28,8 +28,8 @@ He has published peer-reviewed articles on Mormyridae ecology, fish exploitation
 
 | Year | Degree | Institution | Dissertation/Thesis |
 |------|--------|-------------|---------------------|
-| 2026 | **M.S** MSc Climate Change & Marine Science | Atlantic Technical University, Cabo Verde | *Response of Phytoplankton Groups to Dust Deposition under Varying Environmental Conditions: Seasonal and Functional Variations* |
-| 2023 | **M.S** Environmental Assessment & Sustainable Development | University of Diffa, Niger | *Population of Mormyridae in the Niger River (Niamey Area): Diversity, Structure, and Exploitation* |
+| 2026 | **M.Sc** Climate Change & Marine Science | Atlantic Technical University, Cabo Verde | *Response of Phytoplankton Groups to Dust Deposition under Varying Environmental Conditions: Seasonal and Functional Variations* |
+| 2023 | **M.Sc** Environmental Assessment & Sustainable Development | University of Diffa, Niger | *Population of Mormyridae in the Niger River (Niamey Area): Diversity, Structure, and Exploitation* |
 | 2020 | **B.S.** in Environment & Ecology (Fisheries & Aquatic Resources) | University of Diffa, Niger | *Nutritional Performance of a Locally Produced Compound Feed on Two Catfish Species* |
 
 ---

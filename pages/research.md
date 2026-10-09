@@ -36,8 +36,7 @@ M.S. Souleymane's research focuses on advancing open-source data science through
 
 **Souley,S. M. N.**, Kache, S & Mahaman, H. (2026). "Physico-chemical characterization of the Niger river in Niamey and its impacts on Mormyridae biodiversity." *Environmental Research Communications*, 8(6).  [https://doi.org10.1088/2515-7620/ae76e0](https://doi.org/10.1088/2515-7620/ae76e0)
 
-**Souley, S. M. N.**, Rosário, N. E. Do, & Almeida, C. (2026). "Response of phytoplankton under varying environmental conditions in Cabo Verde: a seasonal and interannual analysis Response of phytoplankton under varying environmental conditions in Cabo Verde: a seasonal and interannual analysis." *Environmental Research
-Communications*, 8(5).  [https://doi.org/10.1088/2515-7620/ae6d88](https://doi.org/10.1088/2515-7620/ae6d88)
+**Souley, S. M. N.**, Rosário, N. E. Do, & Almeida, C. (2026). "Response of phytoplankton under varying environmental conditions in Cabo Verde: a seasonal and interannual analysis Response of phytoplankton under varying environmental conditions in Cabo Verde: a seasonal and interannual analysis." *Environmental Research Communications*, 8(5).  [https://doi.org/10.1088/2515-7620/ae6d88](https://doi.org/10.1088/2515-7620/ae6d88)
 
 :::{dropdown} 2025
 :open:

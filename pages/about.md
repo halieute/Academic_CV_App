@@ -16,9 +16,9 @@ Souleymane has participated in multiple international research programs, includi
 
 His research links freshwater ecology, marine science, and climate change—bridging in situ measurements, ecological modeling, and satellite-based monitoring. He actively contributes to scientific outreach and the advancement of accessible environmental research tools through participation in youth water networks and open science communities.
 
-Souleymane holds two Master’s degrees:  
-- **MSc in Climate Change & Marine Science**, Atlantic Technical University (Cabo Verde)  
-- **MSc in Environmental Assessment & Sustainable Development**, University of Diffa (Niger)  
+Souleymane holds two Master’s degrees:
+- **MSc in Climate Change & Marine Science**, Atlantic Technical University (Cabo Verde)
+- **MSc in Environmental Assessment & Sustainable Development**, University of Diffa (Niger)
 
 He has published peer-reviewed articles on Mormyridae ecology, fish exploitation parameters, and aquatic biodiversity in the Niger River, and has ongoing manuscripts on dust–phytoplankton interactions and water quality dynamics. His scientific contributions support sustainable fisheries, aquatic ecosystem conservation, and climate-resilient water resource management in West Africa.
 

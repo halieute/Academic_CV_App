@@ -16,7 +16,7 @@ M.S. Souleymane's research focuses on advancing open-source data science through
 
 - Freshwater Fisheries Ecology and biodiversity conservation
 - Marine Biogeochemistry
-- Ocean–Atmosphere Interactions and dust deposition  
+- Ocean–Atmosphere Interactions and dust deposition
 - Phytoplankton Ecology
 = Aquatic Biodiversity
 - Remote Sensing

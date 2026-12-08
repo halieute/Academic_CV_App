@@ -90,5 +90,5 @@ Feel free to share your thoughts and experiences in the comments.
 
 ---
 
-🌍 **EcoScience with Souleymane**  
+🌍 **EcoScience with Souleymane**
 *Making science accessible to everyone, one post at a time.* 📚✨
